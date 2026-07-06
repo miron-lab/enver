@@ -1,0 +1,67 @@
+.home{
+  margin-top: 70px;
+  max-width: 500px; 
+  margin-bottom: 150px;   
+}
+
+.build{
+  font-size: 80px;
+  font-weight: bold;
+}
+
+.description{
+  color: rgb(145, 133, 133);
+  font-size: 15px;
+  line-height: 39px;
+  max-width: 410px;
+  margin-bottom: 20px;
+}
+
+.button{
+  background-color: #646cffaa;
+  color: white;
+  border-radius: 5px;
+  border: none;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+
+.hero{
+  width: 500px;
+  position: absolute;
+  margin-left: 700px;
+  margin-top: -70px;
+}
+
+.line{
+  position: absolute;
+  margin-left: 600px;
+  margin-top: 10px;
+}
+
+.sercal{
+  position: absolute;
+  margin-left: 1200px;
+  margin-top: -40px;
+}
+
+.play{
+  position: absolute;
+  margin-left: 550px;
+  margin-top: 380px;
+}
+
+.cube{
+  position: absolute;
+  margin-left: 740px;
+  margin-top: 50px;
+  width: 370px;
+}
+
+.add{
+  position: absolute;
+  margin-left: 1200px;
+  margin-top: 410px;
+}

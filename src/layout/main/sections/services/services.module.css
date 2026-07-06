@@ -1,0 +1,28 @@
+.title{
+    margin-top: 50px;
+    font-size: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+}
+
+
+.text_center{
+    display: block;
+    text-align: center;
+}
+
+.play{
+    position: absolute;
+    margin-top:-50px;
+    margin-left: 50px;
+}
+.add{
+    position: absolute;
+    margin-left: 1100px;
+    margin-top: 80px;
+    width: 40px;
+}
+
+

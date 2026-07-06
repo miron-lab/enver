@@ -1,0 +1,16 @@
+.btnOutline{
+    color: white;
+    padding: 10px 15px;
+    border: 1px solid white;
+    background-color: transparent;
+    border-radius: 5px;
+}
+
+.btnSolid{
+    color: white;
+    padding: 10px 15px;
+    border: 1px solid white;
+    background-color: transparent;
+    border-radius: 5px;
+    background-color:var(--primary)
+}
